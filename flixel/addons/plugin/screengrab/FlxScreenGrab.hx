@@ -183,7 +183,7 @@ class FlxScreenGrab extends FlxBasic
 		documentsDirectory = lime.system.System.documentsDirectory;
 		#end
 
-		FileDialog.saveFile(FlxG.stage.window, function(filepath:String, filter):Void
+		FileDialog.saveFile(FlxG.stage.window, null, function(filepath:String, filter):Void
 		{
 			if (filepath != null)
 			{
